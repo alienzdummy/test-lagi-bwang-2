@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-lagi-bwang-2
+  description: test bang
+spec:
+  type: website
+  lifecycle: experimental
+  owner: user:guest
